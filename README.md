@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Hyndhava+Mahesh+Nirjogi+👋;BTech+AIML+Undergraduate+💻;Developer+%7C+Problem+Solver;Hackathon+Participant+🏆;Guinness+World+Record+Certified" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Swati+Raj+Gobala+👋;BTech+CSE+Undergraduate+💻;Developer+%7C+Problem+Solver;Hackathon+Participant+🏆;Guinness+World+Record+Certified" alt="Typing SVG" />
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700"/>
 
@@ -10,11 +10,11 @@
 <div align="center">
   
 ### 🚀 **Guinness World Record Hackathon Participant | National-Level Hackathons**
-### 💡 Developer | B.Tech CSE(AI & ML) @ Woxsen University | Exploring AI & ML
+### 💡 Developer | B.Tech CSE @ Woxsen University | Exploring AI & ML
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hyndhava-mahesh-30894a27a/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hyndhavamahesh345@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=hyndhavamahesh345&color=6C63FF&style=for-the-badge)](https://github.com/hyndhavamahesh345)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swati-raj-gobala-179474289/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:swatiraj2142@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=swati2142&color=6C63FF&style=for-the-badge)](https://github.com/swati2142)
 
 </div>
 
@@ -24,8 +24,8 @@
 
 ### 👨‍💻 About Me
 
-🎓 **B.Tech Computer Science Engineering (AI & ML)** student at **Woxsen University**, Hyderabad  
-📊 **CGPA: 8.29** (ongoing)  
+🎓 **B.Tech Computer Science Engineering** student at **Woxsen University**, Hyderabad  
+📊 **CGPA: 8.3** (ongoing)  
 
 🏆 **Guinness World Record certified hackathon participant**  
 🔥 Selected for high-competition national hackathons  
@@ -123,8 +123,8 @@ Selected from a large applicant pool for a high-intensity national hackathon. Co
 
 **Always open to learning, collaboration, and new opportunities.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hyndhava-mahesh-30894a27a/)
-[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hyndhavamahesh345@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swati-raj-gobala-179474289/)
+[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:swatiraj2142@gmail.com)
 
 <img src="https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg"/>
 
